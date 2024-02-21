@@ -22,7 +22,7 @@ Apple时间机器
 
 
 
-#首先
+# 首先
 下载和你手头设备对应的armbian系统，官方armbian（archlinux/debian/ubuntu....）等都可以。
 
 # 这里
@@ -45,7 +45,7 @@ https://github.com/ophub/amlogic-s9xxx-armbian/tags
 
 将U盘、网线插入设备，通电开机
 
-##在DHCP列表中找到N1的IP
+## 在DHCP列表中找到N1的IP
 
 <img width="761" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/18fd57ad-e20f-4869-b77f-c0e98777217b">
 
@@ -57,12 +57,12 @@ https://github.com/ophub/amlogic-s9xxx-armbian/tags
 ## 随便输入一些乱七八糟你能记的住的密码
 <img width="677" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/eefc0193-8a7d-4103-9949-64ff461895ad">
 
-##配置网络
+## 配置网络
 ```shell
 nano /etc/network/interfaces
 ```
 
-###====配置内容，更具自己的IP填写
+### 配置内容，更具自己的IP填写
 ```shell
 auto lo
 iface lo inet loopback
@@ -84,7 +84,7 @@ iface vmbr0 inet static
 保存退出
 
 
-##换源-网络条件好的忽略
+## 换源-网络条件好的忽略
 ```shell
 https://mirrors.bfsu.edu.cn/help/debian/
 ```
@@ -95,7 +95,7 @@ nano /etc/apt/sources.list
 
 <img width="809" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/3b2e3ad8-f156-4841-93c8-156b87fb4abe">
 
-##更新
+## 更新
 
 ```shell
 apt update && apt upgrade -y
