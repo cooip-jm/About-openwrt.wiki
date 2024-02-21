@@ -1,5 +1,19 @@
 # Welcome to the TVbox lxc All in one wiki!
 
+预计会写下面的东西
+基于armbian的的电视盒子,通过lxc实现all in one
+openwrt
+Mihomo
+AdGuard 
+Docker
+Alist 
+Apple时间机器
+…………
+
+
+
+
+
 ### 首先
 下载和你手头设备对应的armbian系统，官方armbian（archlinux/debian/ubuntu....）等都可以。
 
