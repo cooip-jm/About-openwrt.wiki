@@ -123,6 +123,13 @@ exit
 
 
 ###openwrt内配置网络
+```shell
+nano /etc/config/network 
+```
+<img width="352" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/13762bc1-5652-49f3-a804-0334e6af198e">
 
 
+配置好后
 
+输入修改后的IP 地址
+<img width="1492" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/ffe2fb76-531b-42b8-a69e-731eab1a2f24">
