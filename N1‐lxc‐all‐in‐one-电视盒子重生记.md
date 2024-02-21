@@ -88,15 +88,15 @@ nano /etc/apt/sources.list
 ###更新
 apt update && apt upgrade -y
 
-###修正时区
+### 修正时区
 timedatectl set-timezone Asia/Shanghai
 
-###停用一些服务（根据自己实际情况决定）
+### 停用一些服务（根据自己实际情况决定）
 NetworkManager服务
 systemctl stop NetworkManager
 systemctl disable NetworkManager
 
-###重启网络
+### 重启网络
 /etc/init.d/networking restart
 重启后，ssh IP自行修改和你配置的一致
 
@@ -104,3 +104,8 @@ systemctl disable NetworkManager
 <img width="558" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/0b72e213-d1ef-4ad2-b70f-8452515609fb">
 
 
+
+### 写入EMMC
+armbian-install
+
+<img width="663" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/5c12dc0e-cfda-4ec7-88d6-a84c249fe078">
