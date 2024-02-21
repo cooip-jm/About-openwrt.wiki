@@ -1,3 +1,8 @@
+# 懒人初级目标
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/7ad2cb16-7909-4a9b-a56b-8fa8e64b68a9)
+
+
 ## 安装lxc环境
 ```shell
 apt-get install lxc
