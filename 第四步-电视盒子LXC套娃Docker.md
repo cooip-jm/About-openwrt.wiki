@@ -1,0 +1,58 @@
+## 既然玩LXC了，那么我们尽量让宿主机少些污染，把docker扔进LXC里跑
+
+# 这回轮到Ububtu来担纲
+(alpine / debian 都可以，这只是为了“演出效果”)
+
+# 都是演的 
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/77fd39b3-0d2b-4d00-9b6d-d5a757ede3d8)
+
+
+```s
+lxc-create --name Docker --template download -- --dist ubuntu --release jammy --arch arm64 --server mirrors.bfsu.edu.cn/lxc-images
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/0edfc821-0bf0-4e8b-8e64-8304a5bbd3de)
+
+## 同样的套路
+# 注意
+## 演示里使用的是vmbr0，使用的是宿主的网桥，不是lxcbr0
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/597f333f-dc6e-42ff-9d98-c63596c9ee59)
+
+
+## 启动、换源、安装Docker 服务
+
+ARM ubuntu源使用的是ports
+
+```s
+https://mirrors.bfsu.edu.cn/help/ubuntu-ports/
+```
+
+```s
+lxc-start Docker
+lxc-attach Docker
+
+##进入后
+vi /etc/apt/sources.list
+```
+## 安装一些基础工具
+```s
+apt update && apt upgrade -y && apt install curl nano wget git apt-transport-https ca-certificates apt-utils software-properties-common gnupg lsb-release -y
+```
+
+## 偷懒的一键脚本
+```s
+curl -fsSL https://get.docker.com | bash -s docker --mirror Aliyun
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2acfe618-7c34-4ad6-a10d-a0ff500cd900)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/bd58a328-e19d-4483-82d5-2c918bdf132a)
+
+## 安装个面板
+```s
+docker run -d --restart=always --name="portainer" -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock 6053537/portainer-ce
+
+```
+
+# 剩下的大家好像没什么必要了。。。吧
