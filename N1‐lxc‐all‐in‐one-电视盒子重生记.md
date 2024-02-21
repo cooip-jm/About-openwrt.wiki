@@ -109,3 +109,7 @@ systemctl disable NetworkManager
 armbian-install
 
 <img width="663" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/5c12dc0e-cfda-4ec7-88d6-a84c249fe078">
+
+
+写完后断电拔U盘重启
+
