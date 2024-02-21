@@ -62,7 +62,7 @@ https://wiki.metacubex.one/
 https://github.com/MetaCubeX
 ```
 
-##第二个lxc openwrt
+## 第二个lxc openwrt
 
 ### 使用flippy openwrt rootfs
 ```shell
