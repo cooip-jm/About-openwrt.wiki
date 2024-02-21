@@ -52,8 +52,24 @@ exit
 
 
 具体操作
+```shell
 
-自行了解
+apt install curl nano wget git apt-transport-https ca-certificates apt-utils -y
+wget https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/mihomo-linux-arm64-alpha-6399347.gz
+gzip -d mihomo-linux-arm64-alpha-6399347.gz
+chmod 777 mihomo-linux-arm64-alpha-6399347
+mv mihomo-linux-arm64-alpha-6399347 /usr/local/bin/mihomo
+mkdir /etc/mihomo
+nano /etc/mihomo/config.yaml ## 使用官方推荐配置或者自己按照官方例子填写
+git clone https://github.com/metacubex/metacubexd.git -b gh-pages /etc/mihomo/ui
+nano /etc/systemd/system/mihomo.service   ###官方文档填写
+systemctl daemon-reload
+systemctl enable mihomo
+systemctl start mihomo
+```
+
+
+或者自行了解
 
 ```shell
 https://wiki.metacubex.one/
