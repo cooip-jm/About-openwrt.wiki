@@ -28,7 +28,13 @@ apt install -y  openssh-server nano curl wget apt-transport-https ca-certificate
 ### 安装mihomo
 ![telegram-cloud-photo-size-5-6244447463142439184-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/d0dddf1d-8d37-4f10-a9b9-9f7d9be7725d)
 
-具体操作 自行了解
+具体操作
+
+自行了解
+
 https://wiki.metacubex.one/
+
+
 https://github.com/MetaCubeX
+
 
