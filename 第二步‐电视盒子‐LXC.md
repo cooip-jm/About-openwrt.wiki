@@ -169,4 +169,104 @@ nano /etc/config/network
 
 
 ## 第三个lxc 自定义openwrt
+以官方openwrt举例
+```shell
+https://openwrt.org/
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/9d0bf136-032b-4c6b-b3b9-567775569ed0)
+
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/af355738-dec5-458d-9b89-1a3803d89cd7)
+
+下载rootfs
+
+```shell
+wget https://downloads.openwrt.org/releases/23.05.2/targets/armsr/armv8/openwrt-23.05.2-armsr-armv8-rootfs.tar.gz
+```
+
+解压到lxc目录内，oWrt自己手动创建
+
+```shell
+tar -xzf openwrt-23.05.2-armsr-armv8-rootfs.tar.gz -C /var/lib/lxc/oWrt/rootfs
+```
+增加配置文件
+
+```shell
+nano /var/lib/lxc/oWrt/config
+```
+
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/c0432267-8454-4265-907f-deda110d7bec)
+
+```shell
+# Distribution configuration
+lxc.include = /usr/share/lxc/config/common.conf
+lxc.arch = aarch64
+
+# Container specific configuration
+lxc.apparmor.profile = generated
+lxc.apparmor.allow_nesting = 1
+lxc.rootfs.path = dir:/var/lib/lxc/oWrt/rootfs
+lxc.uts.name = openwrt
+
+# Network configuration eth0
+lxc.net.0.type = veth
+lxc.net.0.link = vmbr0
+lxc.net.0.flags = up
+
+
+# Network configuration  eth1 根据自身需求决定是否添加该项
+lxc.net.1.type = veth
+lxc.net.1.link = vmbr0
+lxc.net.1.flags = up
+
+# PPPoe 根据自身需求决定是否添加该项
+lxc.cgroup2.devices.allow = c 108:0 rwm
+lxc.mount.entry = /dev/ppp dev/ppp none bind,create=file
+
+# TUN 根据自身需求决定是否添加该项
+lxc.cgroup2.devices.allow = c 10:200 rwm
+lxc.mount.entry = /dev/net/tun dev/net/tun none bind,create=file
+
+```
+
+
+### 启动并进入
+```shell
+lxc-start oWrt
+lxc-attach oWrt
+```
+
+### 修改root密码
+```shell
+passw
+```
+
+### 修改openwrt网络
+```shell
+vi /etc/config/network
+```
+
+### 重启网络
+```shell
+/etc/init.d/network restart
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/81442af8-c400-4f61-91d8-aaaaddb91faa)
+
+### 浏览器访问你修改的IP
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/610e5c5d-6c91-4b21-b725-b9c6f2ab2ac7)
+
+
+### 如果要拨号，删除这个接口
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2cb32813-bddd-4672-8990-b83ccd8bb4d4)
+
+
+### 稍微配置一下 网关、DNS 根据自己实际情况来
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/df953295-1432-4492-9c03-26c0494745d5)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/d8544571-f9a0-4e9a-9c33-056b8c6e7818)
+
+### 网络诊断一下，没问题的话进行下一步
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/1707fe83-c082-4c0a-a906-aa67513240bc)
+
 
