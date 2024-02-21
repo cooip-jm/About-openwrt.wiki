@@ -13,15 +13,21 @@ lxc-checkconfig
 
 
 ## 创建第一个lxc
+
 ### 基于debian的mihomo
+
 ```shell
 lxc-create --name mihomo --template download -- --dist debian --release bookworm --arch arm64 --server mirrors.bfsu.edu.cn/lxc-images
 ```
+
 <img width="1062" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/e5ae96d4-a0f1-446c-998d-ac0fa2a74e23">
+
 ### 修改配置
+
 ```shell
 nano /var/lib/lxc/mihomo/config
 ```
+
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/885a8691-4431-479a-b755-15ecc995b980)
 
 
@@ -32,6 +38,7 @@ nano /var/lib/lxc/mihomo/config
 ```shell
 apt install -y  openssh-server nano curl wget apt-transport-https ca-certificates
 ```
+
 ### 安装mihomo
 ![telegram-cloud-photo-size-5-6244447463142439184-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/d0dddf1d-8d37-4f10-a9b9-9f7d9be7725d)
 
