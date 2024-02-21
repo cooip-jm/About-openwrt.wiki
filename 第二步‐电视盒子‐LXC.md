@@ -284,4 +284,16 @@ wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/bash.sh 
 ### 这个用于拨号足够了，非常轻量化
 
 
+### passwall 官方openwrt安装 仅限ARM
+```shell
+wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/install-passwall.sh | sh -s -- -v
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/74f713bb-e449-4a21-abd0-df5d75d56c76)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/49816bb3-a7ff-4156-9ede-042b4536b167)
 
+### openclash 官方openwrt安装
+```shell
+wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/openclash-install.sh | sh -s -- -v
+```
+## 上面只是为了演示
+### 使用mihomo作为网关的话，后两个可以忽略。。。。。。。。。。。
