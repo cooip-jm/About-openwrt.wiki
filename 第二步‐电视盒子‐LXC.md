@@ -165,3 +165,8 @@ nano /etc/config/network
 
 输入修改后的IP 地址
 <img width="1492" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/ffe2fb76-531b-42b8-a69e-731eab1a2f24">
+
+
+
+## 第三个lxc 自定义openwrt
+
