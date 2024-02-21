@@ -55,11 +55,12 @@ exit
 
 自行了解
 
+```shell
 https://wiki.metacubex.one/
-
-
+```
+```shell
 https://github.com/MetaCubeX
-
+```
 
 ##第二个lxc openwrt
 
