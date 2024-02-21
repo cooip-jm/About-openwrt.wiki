@@ -73,3 +73,47 @@ iface eth0 inet static
 ip a
 ```
 
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/a44d89c9-274d-4baa-8048-5f8324689c4c)
+
+
+## 使用AdGuard官方一键脚本
+
+```s
+wget --no-verbose -O - https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/ca04b927-6892-4d37-98fd-4758b7179461)
+
+### 有一些快捷的指令 觉得无聊的时候可以玩玩
+```s
+sudo /opt/AdGuardHome/AdGuardHome -s start|stop|restart|status|install|uninstall
+```
+
+## 根据提示 你修改的IP:3000 初始化
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/152d3b49-f28c-4400-9029-70591ffc9a1a)
+
+## 输入一串不是那么容易忘记的密码
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/c3c6f212-d2ca-4db0-9d13-d43291b065ed)
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2631ecdf-ae5a-4f94-b6a4-ea8b9f33aaeb)
+
+# 最难的部分已经结束了
+## 随便的设置一下
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/12e37a7c-c3e9-4558-bc60-b4c99025c3ae)
+```s
+https://dns.ipv6dns.com/dns-query
+tls://dns.alidns.com
+tls://dns.ipv6dns.com
+h3://dns.alidns.com/dns-query
+```
+
+## 这里 根据你本地ping的结果 填写一下会省很多麻烦
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/824f025f-0962-4546-a9f3-93f896b9e6d3)
+
+## 过滤清单建议官方list 宁少勿多
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/24fd9c50-4db0-4155-b361-f747cc58349a)
+
+
+# 全部配置好后，即可让它接管所有DNS
