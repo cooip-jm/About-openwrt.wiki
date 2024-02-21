@@ -269,4 +269,19 @@ vi /etc/config/network
 ### 网络诊断一下，没问题的话进行下一步
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/1707fe83-c082-4c0a-a906-aa67513240bc)
 
+### 配置基础换进
+我仓库里写了三个非常简陋的基础脚本，凑合用用。
+
+你们有更好的，欢迎PR
+### 官方openwrt安装中文、和设置时区和一些基础环境的，脚本。
+```shell
+wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/bash.sh | sh -s -- -v
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/f19ce49d-4f44-4f49-a298-9960c4844337)
+
+运行完后
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/5e7134df-453a-4de5-8aad-6acb4e976da6)
+### 这个用于拨号足够了，非常轻量化
+
+
 
