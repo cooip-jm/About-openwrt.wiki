@@ -53,7 +53,9 @@ apt install -y  openssh-server nano curl wget apt-transport-https ca-certificate
 ![telegram-cloud-photo-size-5-6244447463142439243-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/acffe995-7eb0-4831-87cf-848b3c6f6e6a)
 
 ### 退出该lxc
+```shell
 exit
+```
 
 
 具体操作
