@@ -50,9 +50,7 @@ https://github.com/MetaCubeX
 
 ## 使用openwrt rootfs
 
-lxc-create --name openwrt --template download -- --dist openwrt --release 23.05 --arch arm64 --server mirrors.bfsu.edu.cn/lxc-images
 
-<img width="1061" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/8fc7ee27-251d-4d4a-b37d-272cf2df7068">
 
 ### 配置网络
 
@@ -81,4 +79,9 @@ lxc.net.1.flags = up
 lxc.cgroup2.devices.allow = c 108:0 rwm
 
 lxc.mount.entry = /dev/ppp dev/ppp none bind,create=file
+
+
+###openwrt内配置网络
+
+
 
