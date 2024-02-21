@@ -26,7 +26,9 @@ Apple时间机器
 下载和你手头设备对应的armbian系统，官方armbian（archlinux/debian/ubuntu....）等都可以。
 
 这里推荐 ophub仓库的armbian镜像(debian/ubuntu不限)
+```shell
 https://github.com/ophub/amlogic-s9xxx-armbian/tags
+```
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/463f4066-1fa5-44f8-9764-4980844d6e72)
 
@@ -53,9 +55,12 @@ https://github.com/ophub/amlogic-s9xxx-armbian/tags
 <img width="677" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/eefc0193-8a7d-4103-9949-64ff461895ad">
 
 ###配置网络
+```shell
 nano /etc/network/interfaces
+```
 
 #######====配置内容，更具自己的IP填写
+```shell
 auto lo
 iface lo inet loopback
 
@@ -70,14 +75,16 @@ iface vmbr0 inet static
         bridge-ports eth0
         bridge-stp off
         bridge-fd 0
-
+```
 <img width="295" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/ee7a8028-2421-4705-939e-8a71583f533a">
 
 保存退出
 
 
 ###换源-网络条件好的忽略
+```shell
 https://mirrors.bfsu.edu.cn/help/debian/
+```
 选择和你使用镜像一致的源
 <img width="996" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/2e5d32d1-720a-45d1-b1a5-1a62f111ae3c">
 
@@ -86,18 +93,27 @@ nano /etc/apt/sources.list
 <img width="809" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/3b2e3ad8-f156-4841-93c8-156b87fb4abe">
 
 ###更新
+```shell
 apt update && apt upgrade -y
+```
 
 ### 修正时区
+```shell
 timedatectl set-timezone Asia/Shanghai
+```
 
 ### 停用一些服务（根据自己实际情况决定）
+
 NetworkManager服务
+
+```shell
 systemctl stop NetworkManager
 systemctl disable NetworkManager
-
+```
 ### 重启网络
+```shell
 /etc/init.d/networking restart
+```
 重启后，ssh IP自行修改和你配置的一致
 
 
@@ -106,8 +122,9 @@ systemctl disable NetworkManager
 
 
 ### 写入EMMC
+```shell
 armbian-install
-
+```
 <img width="663" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/5c12dc0e-cfda-4ec7-88d6-a84c249fe078">
 
 
