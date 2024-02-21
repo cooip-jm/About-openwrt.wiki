@@ -33,6 +33,10 @@ apt install -y  openssh-server nano curl wget apt-transport-https ca-certificate
 
 ![telegram-cloud-photo-size-5-6244447463142439243-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/acffe995-7eb0-4831-87cf-848b3c6f6e6a)
 
+### 退出该lxc
+exit
+
+
 具体操作
 
 自行了解
@@ -42,4 +46,39 @@ https://wiki.metacubex.one/
 
 https://github.com/MetaCubeX
 
+
+
+## 使用openwrt rootfs
+
+lxc-create --name openwrt --template download -- --dist openwrt --release 23.05 --arch arm64 --server mirrors.bfsu.edu.cn/lxc-images
+
+<img width="1061" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/8fc7ee27-251d-4d4a-b37d-272cf2df7068">
+
+### 配置网络
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/b218e1cb-4df5-46b6-a2d9-51894f6f6dae)
+
+####### Network configuration eth0
+
+lxc.net.0.type = veth
+
+lxc.net.0.link = vmbr0
+
+lxc.net.0.flags = up
+
+
+####### Network configuration  eth1
+
+lxc.net.1.type = veth
+
+lxc.net.1.link = vmbr0
+
+lxc.net.1.flags = up
+
+
+####### PPPoe
+
+lxc.cgroup2.devices.allow = c 108:0 rwm
+
+lxc.mount.entry = /dev/ppp dev/ppp none bind,create=file
 
