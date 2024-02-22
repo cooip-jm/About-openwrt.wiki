@@ -307,4 +307,5 @@ wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/openclas
 ```s
 lxc.start.auto = 1
 ```
-
+## 如果要所有的lxc都自动启动
+## 运行lxc-autostart --all
