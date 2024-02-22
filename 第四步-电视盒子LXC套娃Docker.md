@@ -55,4 +55,8 @@ docker run -d --restart=always --name="portainer" -p 9000:9000 -v /var/run/docke
 
 ```
 
-# 剩下的大家好像没什么必要了。。。吧
+# 剩下的好像没什么必要了。。。吧
+
+<img width="1368" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/28dcc0f7-ca69-4b4f-bd8f-024c0d1026db">
+
+
