@@ -300,3 +300,11 @@ wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/openclas
 ```
 ## 上面只是为了演示
 ### 使用mihomo作为网关的话，后两个可以忽略。。。。。。。。。。。
+
+
+# lxc 自动启动
+## 在配置文件里增加
+```s
+lxc.start.auto = 1
+```
+
