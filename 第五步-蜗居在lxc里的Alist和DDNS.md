@@ -119,6 +119,9 @@ curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install
 ## 等域名解析成功，在浏览器访问你的域名:5244
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/ace7ad87-0c7e-4f04-b7e3-cc0918c5701a)
 
+<img width="1073" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/cb4fda04-d38a-4f70-94cb-61562069b78f">
+
+
 ## 在cron里配置alist的自动更新
 添加 每天凌晨3点5分更新一次
 ```s
