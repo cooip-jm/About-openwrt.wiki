@@ -309,3 +309,32 @@ lxc.start.auto = 1
 ```
 ## 如果要所有的lxc都自动启动
 ## 运行lxc-autostart --all
+
+
+# 配置
+## 宿主系统
+```s
+nano /etc/systemd/system/lxc-start.service
+```
+
+```s
+[Unit]
+Description="LXC autostart for lxc user"
+
+[Service]
+ExecStart=/usr/bin/lxc-autostart --all
+
+[Install]
+WantedBy=default.target
+```
+<img width="318" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/5d95797d-6f1d-4461-bd44-50fb8741f1df">
+
+## 启用服务
+
+```s
+systemctl daemon-reload
+systemctl enable lxc-start.service
+systemctl start lxc-start.service
+systemctl status lxc-start.service
+```
+<img width="815" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/63125ea4-4ab7-474d-9a41-17f9dfbb683a">
