@@ -77,3 +77,55 @@ passwd
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/c1d30130-4bfa-4a15-afd4-f579318367bf)
 
 
+# 找一个花钱or不花钱的域名
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/253126b4-33b7-4073-8f6a-758e4fa59878)
+
+## 拿到Token后 测试一下
+```s
+curl http://v6.sync.afraid.org/u/你的token/
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/64ea910b-ba59-4ebf-80e1-e09a2a4140d3)
+
+## 把它写入crontab
+```s
+crontab -e
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/f8f22b45-a2d0-43fc-b281-834953f68404)
+<img width="251" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/304e8868-503f-4b5c-a7cd-6d9b098428f8">
+
+### 具体时间自己写，上面例子是每5分钟上传一次。
+
+
+# 接下来部署Alist
+## 官方Wiki有一键脚本，能偷懒当然偷懒
+### 喜欢手搓的，自行按照Wiki研读
+```s
+https://alist.nn.ci/zh/guide/install/script.html
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/a6bce186-684a-4b80-bb03-9f7e8492cb06)
+
+```s
+curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install
+```
+
+<img width="549" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/2dd316eb-f60c-4ee0-a9b6-f8a6c0865722">
+
+## 根据提示，它给了一个乱七八糟的密码就用它吧
+<img width="498" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/660ca199-e3f4-4404-9b79-4046f47a80ef">
+
+
+## 等域名解析成功，在浏览器访问你的域名:5244
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/ace7ad87-0c7e-4f04-b7e3-cc0918c5701a)
+
+## 在cron里配置alist的自动更新
+添加 每天凌晨3点5分更新一次
+```s
+5 3 * * * curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s update
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/0972870c-e007-4006-b037-279a4f5c05cf)
+
+# 到这里就结束了
+
+## 更多的操作，可以打开脑洞，IPV6资源很丰富，是LXC的绝配
