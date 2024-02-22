@@ -266,6 +266,9 @@ vi /etc/config/network
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/df953295-1432-4492-9c03-26c0494745d5)
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/d8544571-f9a0-4e9a-9c33-056b8c6e7818)
 
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/30d717e1-fb86-4f36-b7e2-60102e7f97f2)
+
+
 ### 网络诊断一下，没问题的话进行下一步
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/1707fe83-c082-4c0a-a906-aa67513240bc)
 
