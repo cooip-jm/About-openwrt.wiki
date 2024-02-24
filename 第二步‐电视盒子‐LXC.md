@@ -57,8 +57,47 @@ apt install -y  openssh-server nano curl wget apt-transport-https ca-certificate
 exit
 ```
 
+## 配置debian 网络
+```s
+nano /etc/systemd/network/eth0.network
+```
 
-具体操作
+## 根据自己实际情况修改
+```s
+[Match]
+Name=eth0
+[Network]
+Address=10.10.10.10/24  
+DNS=10.10.10.1  
+IPForward=yes
+IPv6AcceptRA=true
+[Route]
+Gateway=10.10.10.1
+```
+
+## 启、停服务
+```s
+# 查看网络服务的状态
+systemctl status systemd-networkd
+
+# 启动网络服务
+systemctl start systemd-networkd
+
+# 停止网络服务
+systemctl stop systemd-networkd
+
+# 重启网络服务
+systemctl restart systemd-networkd
+
+# 设置开机启动网络服务
+systemctl enable systemd-networkd
+
+# 禁止开机启动网络服务
+systemctl disable systemd-networkd
+```
+
+
+#  具体操作 mihomo 
 ```shell
 
 apt install curl nano wget git apt-transport-https ca-certificates apt-utils -y
