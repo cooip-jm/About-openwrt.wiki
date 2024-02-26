@@ -57,7 +57,7 @@ apt install -y  openssh-server nano curl wget apt-transport-https ca-certificate
 exit
 ```
 
-## 配置debian 网络
+## 配置LXC 内的debian 网络
 ```s
 nano /etc/systemd/network/eth0.network
 ```
