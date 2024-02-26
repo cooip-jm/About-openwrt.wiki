@@ -279,7 +279,7 @@ lxc-attach oWrt
 
 ### 修改root密码
 ```shell
-passw
+passwd
 ```
 
 ### 修改openwrt网络
