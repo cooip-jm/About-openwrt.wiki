@@ -23,3 +23,10 @@ https://github.com/Toperlock/sing-box-subscribe
 ![telegram-cloud-photo-size-5-6262697917349477884-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/b8bf0f16-777b-4728-8854-4879388c308e)
 
 ### 支持进出都配置协议
+
+# 关于server端的玩法
+```s
+https://github.com/yonggekkk/sing-box_hysteria2_tuic_argo_reality
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/09414e1f-1ed4-43ca-9eeb-613c2ce41344)
