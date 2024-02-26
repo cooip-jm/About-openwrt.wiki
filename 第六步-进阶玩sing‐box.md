@@ -1,0 +1,25 @@
+# [基本和Mihomo配置差不多](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%BA%8C%E6%AD%A5%E2%80%90%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E2%80%90LXC#%E5%88%9B%E5%BB%BA%E7%AC%AC%E4%B8%80%E4%B8%AAlxc)
+
+## 官方Wiki
+```s
+https://sing-box.sagernet.org/zh/installation/package-manager/#_2
+```
+## 两步搞定，但是config.json需要自己好好弄弄
+![telegram-cloud-photo-size-5-6262697917349477892-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/c6b5da6a-cd41-463c-b26f-d1d2e7607c75)
+### sing-box 官方有一键脚本，systemd都给做完了😂自己搞定config.json就行
+### 具体参考
+```s
+https://github.com/Toperlock/sing-box-subscribe
+```
+<img width="1372" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/5c0130f3-0e64-4e8a-bc2a-7b8de90f6ff8">
+
+
+
+## 有些优点
+### 比如比较省内存
+![telegram-cloud-photo-size-5-6262697917349477889-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/86f5f623-5bcd-4821-a794-b7f4745000f6)
+
+### 可以蹭用mihomo的ui面板
+![telegram-cloud-photo-size-5-6262697917349477884-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/b8bf0f16-777b-4728-8854-4879388c308e)
+
+### 支持进出都配置协议
