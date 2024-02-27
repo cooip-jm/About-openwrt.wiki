@@ -122,6 +122,14 @@ curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install
 <img width="1073" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/cb4fda04-d38a-4f70-94cb-61562069b78f">
 
 
+## 获取本机IP V6 方法
+
+```s
+ip a | grep 2408 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###联通
+ip a | grep 2409 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###移动
+ip a | grep 24e1 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###电信
+```
+
 ## 在cron里配置alist的自动更新
 添加 每天凌晨3点5分更新一次
 ```s
