@@ -136,6 +136,27 @@ ip a | grep 240e |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###电信
 curl "http://上报地址&token=ABCefsaaafd&$(ip a | grep 2409 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p')"  ###按照服务商格式自行修改
 ```
 
+### 额外的
+
+```s
+API v2 supports these four URLs:
+
+https://sync.afraid.org/u/<record-token>/?ip=<address>
+https://sync.afraid.org/u/?u=<user>&p=<password>&h=<hostname>&ip=<address>
+https://<user>:<password>@sync.afraid.org/u/?h=<hostname>&ip=<address> (basic auth)
+https://<user>:<password>@sync.afraid.org/nic/update/?hostname=<hostname>&myip=<address> (basic auth)
+sync.afraid.org only has an A record. To reach the update service via IPv6 you have to use v6.sync.afraid.org. Both hosts can update both record types (A or AAAA); the only difference is the auto-detected IP address if the &ip= query parameter is left out.
+
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/50e2a6e2-5a11-4e5a-b0fd-26757c0f9b8f)
+
+
+
+### 样例
+```s
+https://v6.sync.afraid.org/u/<record-token>/?ip=$(ip a | grep 2408 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p')"
+```
+
 ## 在cron里配置alist的自动更新
 添加 每天凌晨3点5分更新一次
 ```s
