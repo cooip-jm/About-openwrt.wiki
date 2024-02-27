@@ -127,7 +127,7 @@ curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install
 ```s
 ip a | grep 2408 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###联通
 ip a | grep 2409 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###移动
-ip a | grep 24e1 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###电信
+ip a | grep 240e |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###电信
 ```
 
 ## 在cron里配置alist的自动更新
