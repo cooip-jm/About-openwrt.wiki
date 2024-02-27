@@ -130,6 +130,12 @@ ip a | grep 2409 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###移动
 ip a | grep 240e |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p'  ###电信
 ```
 
+## Curl 上报方式
+
+```s
+curl "http://上报地址&token=ABCefsaaafd&$(ip a | grep 2409 |awk '{print $2}' | cut -d'/' -f1 | sed -n '1p')"  ###按照服务商格式自行修改
+```
+
 ## 在cron里配置alist的自动更新
 添加 每天凌晨3点5分更新一次
 ```s
