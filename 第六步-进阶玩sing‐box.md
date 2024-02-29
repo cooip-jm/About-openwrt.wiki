@@ -7,6 +7,14 @@ https://sing-box.sagernet.org/zh/installation/package-manager/#_2
 ## 两步搞定，但是config.json需要自己好好弄弄
 ![telegram-cloud-photo-size-5-6262697917349477892-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/c6b5da6a-cd41-463c-b26f-d1d2e7607c75)
 ### sing-box 官方有一键脚本，systemd都给做完了😂自己搞定config.json就行
+
+## 如要使用最新的Beta版（debian/ubuntu）使用这个脚本
+```s
+bash <(curl -fsSL https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/sing-box-deb-install.sh)
+
+```
+
+
 ### 具体参考
 ```s
 https://github.com/Toperlock/sing-box-subscribe
