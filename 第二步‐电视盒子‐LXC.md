@@ -175,6 +175,12 @@ lxc.mount.entry = /dev/ppp dev/ppp none bind,create=file
 lxc.cgroup2.devices.allow = c 10:200 rwm
 lxc.mount.entry = /dev/net/tun dev/net/tun none bind,create=file
 
+# 启用N1 的无线网卡
+lxc.net.2.type = phys
+lxc.net.2.link = wlan0
+lxc.net.2.flags = up
+lxc.net.2.name = wlan0
+
 ```
 
 启动openwrt
