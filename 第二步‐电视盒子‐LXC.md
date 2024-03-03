@@ -125,7 +125,9 @@ https://github.com/MetaCubeX
 ```
 
 ## 第二个lxc openwrt
-![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2c8a585a-aad1-40f1-88fc-15d82d58b7a7)
+
+<img width="1266" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/a8f89c8c-e758-4d4f-8e98-212b040a9265">
+
 
 ## 使用flippy openwrt rootfs
 ```shell
