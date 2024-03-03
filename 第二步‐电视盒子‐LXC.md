@@ -213,6 +213,7 @@ nano /etc/config/network
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/9a8ae7af-c7de-4759-9a64-eb34d6df6d08)
 
 
+
 ### 配置文件中添加
 ```s
 # 启用N1 的无线网卡
@@ -223,6 +224,9 @@ lxc.net.2.name = wlan0
 ```
 ### 保存并重启这个lxc
 <img width="1263" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/ed1563c1-d90f-4987-976c-68a294158215">
+
+
+<img width="1150" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/adee9c0a-4835-4cf8-b86e-37bfbb6698d9">
 
 
 ## 第三个lxc 自定义openwrt
