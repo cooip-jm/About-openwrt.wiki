@@ -214,6 +214,7 @@ nano /etc/config/network
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/3611699a-5e5c-4fc1-905b-a7b2526d08a1)
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/ea4b4812-5c3c-48cb-9ca6-872bbe0d4eb2)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2c8a585a-aad1-40f1-88fc-15d82d58b7a7)
 
 ## 在这个rootfs内启用N1的无线网卡
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/9a8ae7af-c7de-4759-9a64-eb34d6df6d08)
