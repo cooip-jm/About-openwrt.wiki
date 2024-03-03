@@ -207,6 +207,7 @@ nano /etc/config/network
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/3611699a-5e5c-4fc1-905b-a7b2526d08a1)
 
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/ea4b4812-5c3c-48cb-9ca6-872bbe0d4eb2)
 
 ## 第三个lxc 自定义openwrt
 以官方openwrt举例
