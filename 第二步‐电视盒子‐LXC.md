@@ -41,7 +41,7 @@ nano /var/lib/lxc/mihomo/config
 
 ### 基础环境
 ```shell
-apt install -y  openssh-server nano curl wget apt-transport-https ca-certificates
+apt install -y  openssh-server nano curl wget git apt-transport-https ca-certificates
 ```
 
 ### 安装mihomo
