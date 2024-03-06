@@ -121,7 +121,7 @@ h3://dns.alidns.com/dns-query
 
 
 # 如果使用Debian or Ubuntu的rootfs 
-## 某些rootfs会内置systemd-resolved，这会影响到adguard的正常运行
+## 某些rootfs会内置systemd-resolved的配置会占用53端口，这会影响到adguard的正常运行
 ### 如果不确定53端口是否被占用可以使用
 ```s
 apt install lsof -y
