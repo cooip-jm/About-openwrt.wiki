@@ -117,3 +117,45 @@ h3://dns.alidns.com/dns-query
 
 
 # 全部配置好后，即可让它接管所有DNS
+
+
+
+# 如果使用Debian or Ubuntu的rootfs 
+## 某些rootfs会内置systemd-resolved，这会影响到adguard的正常运行
+### 如果不确定53端口是否被占用可以使用
+```s
+apt install lsof -y
+lsof -i :53  ###查看端口占用情况
+```
+## 如果显示如下,需要调整一下这个业务
+
+```s
+COMMAND     PID            USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+systemd-r 14542 systemd-resolve   13u  IPv4  86178      0t0  UDP 127.0.0.53:domain
+systemd-r 14542 systemd-resolve   14u  IPv4  86179      0t0  TCP 127.0.0.53:domain
+```
+```s
+sudo mkdir -p /etc/systemd/resolved.conf.d
+```
+
+```s
+nano /etc/systemd/resolved.conf.d/adguardhome.conf
+```
+
+```s
+[Resolve]
+DNS=127.0.0.1
+DNSStubListener=no
+```
+
+## 然后
+
+```s
+sudo mv /etc/resolv.conf /etc/resolv.conf.backup
+sudo ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf
+```
+## 重启这个服务
+```s
+sudo systemctl reload-or-restart systemd-resolved
+```
+# 操作完这些再安装adguard
