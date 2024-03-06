@@ -30,6 +30,16 @@ https://github.com/Toperlock/sing-box-subscribe
 ### 可以蹭用mihomo的ui面板
 ![telegram-cloud-photo-size-5-6262697917349477884-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/b8bf0f16-777b-4728-8854-4879388c308e)
 
+## 使用自定义模版生成订阅，顺便自己写个定时，更新最新的内核
+![telegram-cloud-photo-size-5-6287324843212912550-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/86d3b496-ee73-470c-8686-f537bf508334)
+<img width="406" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/312524af-9a16-4358-b3ed-2e73aa1e8ba9">
+
+
+```s
+6 */2 * * * cd ~/sub && python3 main.py
+1 */3 * * * * bash <(curl -fsSL https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/sing-box-deb-install.sh)
+```
+
 ### 支持进出都配置协议
 
 # 关于server端的玩法
