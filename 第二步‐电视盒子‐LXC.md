@@ -370,6 +370,11 @@ wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/install-
 wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/openclash-install.sh | sh -s -- -v
 ```
 ## 上面只是为了演示
+
+## 额外的一些配置，比如v6 DNS
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/585a22b6-42de-4790-b764-7f5e7a26b2f5)
+
+
 ### 使用mihomo作为网关的话，后两个可以忽略。。。。。。。。。。。
 
 
