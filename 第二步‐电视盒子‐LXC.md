@@ -414,3 +414,32 @@ systemctl start lxc-start.service
 systemctl status lxc-start.service
 ```
 <img width="815" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/63125ea4-4ab7-474d-9a41-17f9dfbb683a">
+
+# 关于debian/ubuntu 或使用(systemd)journalctl在 lxc中的日志相关操作
+
+## 查看日志占用
+```s
+journalctl --disk-usage
+```
+
+## 清理方法可以采用按照日期清理，或者按照允许保留的容量清理
+```s
+journalctl --vacuum-time=2d
+journalctl --vacuum-size=500M
+```
+
+## 如果要手工删除日志文件，则在删除前需要先轮转一次journal日志
+```s
+systemctl kill --kill-who=main --signal=SIGUSR2 systemd-journald.service
+```
+
+## 要启用日志限制持久化配置，可以修改 /etc/systemd/journald.conf
+```s
+SystemMaxUse=16M
+ForwardToSyslog=no
+```
+
+## 然后重启服务
+```s
+systemctl restart systemd-journald.service
+```
