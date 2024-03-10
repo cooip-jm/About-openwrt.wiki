@@ -374,6 +374,12 @@ wget -O - https://raw.githubusercontent.com/cooip-jm/About-openwrt/main/openclas
 ## 额外的一些配置，比如v6 DNS
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/585a22b6-42de-4790-b764-7f5e7a26b2f5)
 
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/db00bc7b-e68c-4c0b-824d-fd9a0cb2b142)
+
+## 计划任务重，自动更新openwrt软件包
+```s
+opkg update && opkg list-upgradable | cut -f 1 -d ' ' | xargs opkg upgrade
+```
 
 ### 使用mihomo作为网关的话，后两个可以忽略。。。。。。。。。。。
 
