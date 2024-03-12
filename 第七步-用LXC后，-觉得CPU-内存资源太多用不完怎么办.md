@@ -23,6 +23,6 @@ lxc.mount.entry = /dev/kvm dev/kvm none bind,create=file
 
 ## 启动后，在lxc中，按照F大的教程，添加QEMU相关的环境和工具
 ```s
-sudo apt-get install -y gconf2 qemu-system-arm qemu-system-x86_64 qemu-utils qemu-efi ipxe-qemu libvirt-daemon-system libvirt-clients bridge-utils virtinst virt-manager seabios vgabios gir1.2-spiceclientgtk-3.0 xauth 
+sudo apt-get install -y gconf2 qemu-system-arm qemu-system qemu-utils qemu-efi ipxe-qemu libvirt-daemon-system libvirt-clients bridge-utils virtinst virt-manager seabios vgabios gir1.2-spiceclientgtk-3.0 xauth 
 ```
 
