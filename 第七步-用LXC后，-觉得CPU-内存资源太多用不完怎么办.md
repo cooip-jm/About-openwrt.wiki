@@ -11,7 +11,7 @@ https://github.com/unifreq/openwrt_packit/blob/master/files/qemu-aarch64/qemu-aa
 nano /etc/lxc/default.conf
 ```
 
-# 首先要确保lxc整正确挂载KVM
+# 首先要确保lxc正确挂载KVM
 ## 配置文件中加入
 ```s
 # /dev/kvm
