@@ -6,6 +6,11 @@
 https://github.com/unifreq/openwrt_packit/blob/master/files/qemu-aarch64/qemu-aarch64-readme.md
 ```
 
+## 为了减少每次都修改网卡的vmbr0 手动改一下默认模板,自己也可以往里面加点别的料
+```s
+nano /etc/lxc/default.conf
+```
+
 # 首先要确保lxc整正确挂载KVM
 ## 配置文件中加入
 ```s
