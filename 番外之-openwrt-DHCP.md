@@ -43,3 +43,8 @@ config tag 'singboxV4only'
 # lxc的mac地址在各自的配置文件里，或者在lxc中通过ip a查看
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/60e8cfdf-269d-4c10-9ca2-6b87a9e26ed9)
 
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/64c6dae9-ff63-49f7-aa8b-df3ba176c130)
+
+<img width="588" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/2d086fb0-2038-4fbd-8fff-8cfb558713cd">
+
+
