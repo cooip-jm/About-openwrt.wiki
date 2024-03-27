@@ -25,7 +25,7 @@ ExecStart=/usr/bin/qbittorrent-nox -d --webui-port=80
 WantedBy=multi-user.target
 ```
 
-## 浏览器http://IP登陆即可
+## 浏览器http://IP   登陆即可
 ## 原始用户名admin密码adminadmin
 <img width="337" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/0796dc70-a294-485b-8069-5aa0424fa3fc">
 
