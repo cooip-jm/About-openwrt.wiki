@@ -1,4 +1,6 @@
 # PVE乱入之 sub store
+![telegram-cloud-photo-size-5-6062263024984636251-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/049c05c5-8707-4ba4-94c1-e04895501f9a)
+
 # 克隆个debian ，纯lxc也可以使用这种方式
  
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/aeccc532-99d2-4ac4-a14b-4ad0e75b3336)
