@@ -23,7 +23,6 @@ https://github.com/ophub/amlogic-s9xxx-armbian
 ![telegram-cloud-photo-size-5-6253403676840409972-x](https://github.com/cooip-jm/About-openwrt/assets/78735965/f73fb2a0-0a8f-4256-a199-57bf39d1eeb3)
 ![telegram-cloud-photo-size-5-6253403676840409973-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/15af6888-d597-4956-a047-08642f040295)
 ![telegram-cloud-photo-size-5-6253403676840409979-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/5e1f1e0e-fc17-441c-8528-856f404f2130)
-![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/1c7c5480-5bb0-42be-8595-e37cc72fc231)
-![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/4560e376-72af-4f9a-a42b-c9f91d708273)
+
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/a12eb585-ca13-43e1-8065-3838f1cbfc5b)
