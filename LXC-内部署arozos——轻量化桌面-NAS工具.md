@@ -7,7 +7,7 @@ wget -O install.sh https://raw.githubusercontent.com/tobychui/arozos/master/inst
 ```
 ![telegram-cloud-photo-size-5-6253403676840409950-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/10a95c7c-a2b7-4695-bb41-207175b92eec)
 
-# 作则仓库
+# 作者仓库
 
 ```
 https://github.com/tobychui/arozos
@@ -24,5 +24,6 @@ https://github.com/ophub/amlogic-s9xxx-armbian
 ![telegram-cloud-photo-size-5-6253403676840409973-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/15af6888-d597-4956-a047-08642f040295)
 ![telegram-cloud-photo-size-5-6253403676840409979-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/5e1f1e0e-fc17-441c-8528-856f404f2130)
 
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/17e36828-f577-4899-8448-2bbee6071136)
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/a12eb585-ca13-43e1-8065-3838f1cbfc5b)
