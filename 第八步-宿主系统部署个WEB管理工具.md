@@ -37,7 +37,7 @@ armbian-software
 <img width="978" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/0e9186d4-6de4-4547-b3b4-93588bb5c28d">
 
 
-# 作则仓库
+# 作者仓库
 ```
 https://github.com/tobychui/arozos
 ```
