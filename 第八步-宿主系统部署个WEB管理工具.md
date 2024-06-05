@@ -27,9 +27,13 @@ armbian-software
 
 <img width="1060" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/79c966ea-c049-405c-84e1-dcbeb4f1615f">
 
-## 内置浏览器....
+## 内置浏览器套娃....
+![telegram-cloud-photo-size-5-6269383261578968537-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/7395e235-a29b-4cd5-be33-4ad342b7f9cd)
 
-<img width="904" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/bdd6a5a2-51ef-4862-b82e-2fa445c4455d">
+![telegram-cloud-photo-size-5-6269383261578968549-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/b5bce137-1a5d-4789-8d4a-9fbbd230af5b)
+
+![telegram-cloud-photo-size-5-6269383261578968562-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/3838adbe-78e4-41ce-9c08-24260705dd54)
+
 
 ## 内置播放器测试
 <img width="1073" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/87859030-70d6-494b-a1a4-e52c8363074f">
