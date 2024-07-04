@@ -57,3 +57,41 @@ https://xream.notion.site/Sub-Store-abe6a96944724dc6a36833d5c9ab7c87
 ![telegram-cloud-photo-size-5-6062263024984636202-y](https://github.com/cooip-jm/About-openwrt/assets/78735965/62019386-b39a-487e-b412-03718100bded)
 
 # sing-box动态订阅配置完成
+
+
+#使用作者自有docker镜像
+
+启用80前端和3000后端，lxc /root作为映射目录
+
+A方案
+
+```
+
+docker run -d --name sub-store --network host --restart always -v /root:/opt/app/data -e SUB_STORE_BACKEND_CRON="0 0 * * *" -e SUB_STORE_FRONTEND_BACKEND_PATH="/" -e SUB_STORE_FRONTEND_HOST="0.0.0.0" -e SUB_STORE_FRONTEND_PORT="80" -e SUB_STORE_DATA_BASE_PATH="/opt/app/data" -e SUB_STORE_BACKEND_API_HOST="0.0.0.0" -e SUB_STORE_BACKEND_API_PORT="3000" -i -t xream/sub-store:latest
+
+```
+
+#B方案
+
+```
+
+version: "3.8"
+services:
+  sub-store:
+    image: xream/sub-store:latest
+    container_name: sub-store
+    network_mode: host
+    restart: always
+    volumes:
+      - /root:/opt/app/data
+    environment:
+      - SUB_STORE_BACKEND_CRON=0 0 * * *
+      - SUB_STORE_FRONTEND_BACKEND_PATH=/
+      - SUB_STORE_FRONTEND_HOST=0.0.0.0
+      - SUB_STORE_FRONTEND_PORT=80
+      - SUB_STORE_DATA_BASE_PATH=/opt/app/data
+      - SUB_STORE_BACKEND_API_HOST=0.0.0.0
+      - SUB_STORE_BACKEND_API_PORT=3000
+    stdin_open: true
+    tty: true
+```
