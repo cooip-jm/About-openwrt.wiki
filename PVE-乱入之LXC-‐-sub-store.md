@@ -37,6 +37,24 @@ ssm new -i
 
 ## 安装部分结束
 
+# 更新
+
+## 前端
+
+```
+
+ssm update -n ssm-frontend
+
+```
+
+## 后端
+
+```
+
+ssm update
+
+```
+
 # 官方文档 可以自己研究
 
 ```s
