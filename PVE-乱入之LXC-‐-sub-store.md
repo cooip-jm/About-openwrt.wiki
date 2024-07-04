@@ -59,11 +59,11 @@ https://xream.notion.site/Sub-Store-abe6a96944724dc6a36833d5c9ab7c87
 # sing-box动态订阅配置完成
 
 
-#使用作者自有docker镜像
+# 使用作者自有docker镜像
 
 启用80前端和3000后端，lxc /root作为映射目录
 
-A方案
+## A方案
 
 ```
 
@@ -71,7 +71,7 @@ docker run -d --name sub-store --network host --restart always -v /root:/opt/app
 
 ```
 
-#B方案
+## B方案
 
 ```
 
