@@ -1,0 +1,58 @@
+# 由于Armbian上游移除ifupdown(ifupdown2) 导致配置PVE/LXC失联
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/e2a7e842-93e3-4a03-80e0-5d7286c2c680)
+## 原文
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2f5c48f4-06d1-482b-be20-8649cfaff823)
+
+```
+https://github.com/search?q=repo%3Aarmbian%2Fbuild+netplan&type=pullrequests
+https://github.com/armbian/build/pull/6756
+```
+# 由于新版Armbian全面转向采用NetworkManager/systemd-networkd
+# 将导致需要使用ifupdown(ifupdown2)配置的LXC和PVE的配置教程失效、设备失联
+
+# 解决办法
+
+##  安装Armbian后 (Arm PVE仅限Debian)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/5606fabe-5d91-4a96-8e71-06293c2ead3f)
+
+## [下载和安装Armbain](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one#%E6%89%BE%E5%88%B0%E5%92%8C%E4%BD%A0%E8%AE%BE%E5%A4%87%E5%9E%8B%E5%8F%B7%E5%AF%B9%E5%BA%94%E7%9A%84%E9%95%9C%E5%83%8F)
+
+# Arm PVE 安装步骤 （先挖坑，后续有时间再补图） 
+## 安装 ifupdown2及一些工具
+```
+apt update && sudo apt install ifupdown2 resolvconf bridge-utils lm-sensors -y
+```
+## 配置网络
+```
+nano /etc/network/interfaces ##内容和以前的写法一样
+``
+### [参考-配置网络](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one#%E9%85%8D%E7%BD%AE%E7%BD%91%E7%BB%9C)
+
+```
+https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one
+```
+
+
+## 禁用这两类网络服务 (可以全部都执行)
+```
+systemctl disable systemd-networkd
+systemctl disable systemd-networkd.socket
+systemctl disable NetworkManager
+```
+## 启用新的网络配置
+systemctl enable networking
+
+# 检查好陪之后重启
+```
+reboot
+```
+# 必须重启，不然网络不生效
+
+
+# 一键308 PVE
+## 重启后
+```
+armbian-software
+```
+## 输入308一键安装PVE
+
