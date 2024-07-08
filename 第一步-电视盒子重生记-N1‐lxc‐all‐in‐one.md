@@ -47,6 +47,11 @@ https://github.com/ophub/amlogic-s9xxx-armbian/tags
 nano /etc/network/interfaces
 ```
 
+## 2024年6月下旬以后的armbian版本需注意
+### [2024年6月下旬之后的版本网络配置的变更](https://github.com/cooip-jm/About-openwrt/wiki/%E9%87%8D%E8%A6%81-PVE-or-LXC-%E5%9C%A8Armbian-2024%E5%B9%B46%E6%9C%88%E4%B8%8B%E6%97%AC%E4%B9%8B%E5%90%8E%E7%9A%84%E7%89%88%E6%9C%AC%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE%E7%9A%84%E5%8F%98%E6%9B%B4#%E5%AE%89%E8%A3%85-ifupdown2%E5%8F%8A%E4%B8%80%E4%BA%9B%E5%B7%A5%E5%85%B7)
+
+### [多加了一些步骤](https://github.com/cooip-jm/About-openwrt/wiki/%E9%87%8D%E8%A6%81-PVE-or-LXC-%E5%9C%A8Armbian-2024%E5%B9%B46%E6%9C%88%E4%B8%8B%E6%97%AC%E4%B9%8B%E5%90%8E%E7%9A%84%E7%89%88%E6%9C%AC%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE%E7%9A%84%E5%8F%98%E6%9B%B4#%E5%AE%89%E8%A3%85-ifupdown2%E5%8F%8A%E4%B8%80%E4%BA%9B%E5%B7%A5%E5%85%B7)
+
 ### 配置内容，更具自己的IP填写
 ```shell
 auto lo
