@@ -18,14 +18,17 @@ https://github.com/armbian/build/pull/6756
 ## [下载和安装Armbain](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one#%E6%89%BE%E5%88%B0%E5%92%8C%E4%BD%A0%E8%AE%BE%E5%A4%87%E5%9E%8B%E5%8F%B7%E5%AF%B9%E5%BA%94%E7%9A%84%E9%95%9C%E5%83%8F)
 
 # Arm PVE 安装步骤 （先挖坑，后续有时间再补图） 
+
 ## 安装 ifupdown2及一些工具
+
 ```
 apt update && sudo apt install ifupdown2 resolvconf bridge-utils lm-sensors -y
 ```
+
 ## 配置网络
 ```
 nano /etc/network/interfaces ##内容和以前的写法一样
-``
+```
 ### [参考-配置网络](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one#%E9%85%8D%E7%BD%AE%E7%BD%91%E7%BB%9C)
 
 ```
