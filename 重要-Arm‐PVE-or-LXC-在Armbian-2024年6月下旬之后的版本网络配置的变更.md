@@ -75,7 +75,8 @@ armbian-software
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/283cc473-1047-4138-9e2d-0f11e553b0d9)
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2791aec7-c800-4a1b-ba44-3c3ea6fea52f)
-
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2f3524a8-dafb-4be5-a936-142d9ccbb9ca)
+## 安装完成
 
 
 
