@@ -17,7 +17,7 @@ https://github.com/armbian/build/pull/6756
 
 ## [下载和安装Armbain](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one#%E6%89%BE%E5%88%B0%E5%92%8C%E4%BD%A0%E8%AE%BE%E5%A4%87%E5%9E%8B%E5%8F%B7%E5%AF%B9%E5%BA%94%E7%9A%84%E9%95%9C%E5%83%8F)
 
-# Arm PVE 安装步骤 （先挖坑，后续有时间再补图） 
+# Arm PVE 安装步骤  
 
 ## 安装 ifupdown2及一些工具
 
@@ -67,7 +67,15 @@ reboot
 ```
 armbian-software
 ```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/8dfe817d-81eb-4afd-8c14-b15213e0ce45)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/7e73cd08-f843-480b-b976-5dc0d83287d0)
+
 ## 输入308一键安装PVE
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/283cc473-1047-4138-9e2d-0f11e553b0d9)
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2791aec7-c800-4a1b-ba44-3c3ea6fea52f)
+
 
 
 
