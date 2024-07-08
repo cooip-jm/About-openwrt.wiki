@@ -24,11 +24,16 @@ https://github.com/armbian/build/pull/6756
 ```
 apt update && sudo apt install ifupdown2 resolvconf bridge-utils lm-sensors -y
 ```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/64625219-d068-4083-ae2d-ebc6f3d25a11)
+
 
 ## 配置网络
 ```
 nano /etc/network/interfaces ##内容和以前的写法一样
 ```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/28d74516-7f6e-438b-a7c2-127b778be415)
+
+
 ### [参考-配置网络](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%B8%80%E6%AD%A5-%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%E9%87%8D%E7%94%9F%E8%AE%B0-N1%E2%80%90lxc%E2%80%90all%E2%80%90in%E2%80%90one#%E9%85%8D%E7%BD%AE%E7%BD%91%E7%BB%9C)
 
 ```
@@ -42,10 +47,15 @@ systemctl disable systemd-networkd
 systemctl disable systemd-networkd.socket
 systemctl disable NetworkManager
 ```
-## 启用新的网络配置
-systemctl enable networking
 
-# 检查好陪之后重启
+## 启用新的网络配置
+```
+systemctl enable networking
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/30d76817-e24b-45d8-b1e3-b3d974df2182)
+
+
+# 检查好配置后重启
 ```
 reboot
 ```
@@ -58,4 +68,22 @@ reboot
 armbian-software
 ```
 ## 输入308一键安装PVE
+
+
+
+### 先编辑在这里，有空再单独成篇
+
+# 内核更新之Flippy编译内核
+## 更新频道 
+```
+https://t.me/openwrt_flippy
+```
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/5da4f02b-b2c5-4c59-843f-67e628dd3929)
+
+## 在放最新内核4个压缩文件的目录中执行
+```
+armbian-update
+```
+
+![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/933d9352-126c-43e4-ae9c-7ffe259865de)
 
