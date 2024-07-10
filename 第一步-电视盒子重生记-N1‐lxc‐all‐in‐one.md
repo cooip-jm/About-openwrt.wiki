@@ -73,6 +73,31 @@ iface vmbr0 inet static
 
 保存退出
 
+### 如果要使用macvlan作为基础网络配置可以这样写
+```
+auto mvlan0
+iface mvlan0 inet manual
+    pre-up ip link add mvlan0 link eth0 type macvlan mode bridge
+    up ip link set dev mvlan0 up
+```
+### 临时性尝试macvlan可以在 shell下运行
+```
+ip link add mvlan0 link eth0 type macvlan mode bridge
+ip link set dev mvlan0 up
+
+```
+### 然后修改对应lxc的配置文件,将网络部分修改为
+```
+lxc.network.type = macvlan
+## lxc.network.macvlan.mode = bridge ## 可不加该行
+lxc.network.flags = up
+lxc.network.link = mvlan0
+lxc.network.name = eth0
+lxc.network.hwaddr = 00:xx:xx:xx:xx:xx ## 可不加，如要加，自己确定好mac地址
+lxc.network.mtu = 1500  # 可不加
+
+```
+
 
 ## 换源-网络条件好的忽略
 ```shell
