@@ -75,10 +75,19 @@ iface vmbr0 inet static
 
 ### 如果要使用macvlan作为基础网络配置可以这样写
 ```
-auto mvlan0
-iface mvlan0 inet manual
-    pre-up ip link add mvlan0 link eth0 type macvlan mode bridge
-    up ip link set dev mvlan0 up
+##### 注意，MACVLAN不是推荐配置方式。
+#source /etc/network/interfaces.d/*
+auto eth0
+iface eth0 inet manual
+auto macvlan0
+iface macvlan0 inet static
+    pre-up ip link add macvlan0 link eth0 type macvlan mode bridge
+    address 11.0.9.62
+    netmask 255.255.255.0
+    gateway 11.0.9.19
+    dns-nameservers 11.0.9.10
+    post-down ip link del macvlan0 link eth0 type macvlan mode bridge
+
 ```
 ### 临时性尝试macvlan可以在 shell下运行
 ```
