@@ -22,7 +22,7 @@ https://github.com/armbian/build/pull/6756
 ## 安装 ifupdown2及一些工具
 
 ```
-apt update && sudo apt install ifupdown2 resolvconf bridge-utils lm-sensors -y
+apt update && apt install ifupdown2 resolvconf bridge-utils lm-sensors -y
 ```
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/64625219-d068-4083-ae2d-ebc6f3d25a11)
 
