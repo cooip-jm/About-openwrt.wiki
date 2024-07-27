@@ -95,10 +95,13 @@ netplan apply
 
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/f5147d31-849c-424c-98b0-bb933066650f">
 
+![image](https://github.com/user-attachments/assets/2de1eddb-db49-4aaa-9add-71e96d19e8ef)
 
 
 
-### （2024年6月下旬以后版本不建议使用该方式）配置内容，更具自己的IP填写 
+### （2024年6月下旬以后版本不建议使用该方式）配置内容，根据自己的IP填写 
+### （2024年6月下旬以后版本不建议使用该方式）
+### （2024年6月下旬以后版本不建议使用该方式）
 ```shell
 
 ### 2024年6月下旬以后版本不建议使用该方式
