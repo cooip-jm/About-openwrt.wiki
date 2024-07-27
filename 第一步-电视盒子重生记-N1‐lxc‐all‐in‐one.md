@@ -52,8 +52,56 @@ nano /etc/network/interfaces
 
 ### [多加了一些步骤](https://github.com/cooip-jm/About-openwrt/wiki/%E9%87%8D%E8%A6%81-Arm%E2%80%90PVE-or-LXC-%E5%9C%A8Armbian-2024%E5%B9%B46%E6%9C%88%E4%B8%8B%E6%97%AC%E4%B9%8B%E5%90%8E%E7%9A%84%E7%89%88%E6%9C%AC%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE%E7%9A%84%E5%8F%98%E6%9B%B4#%E5%AE%89%E8%A3%85-ifupdown2%E5%8F%8A%E4%B8%80%E4%BA%9B%E5%B7%A5%E5%85%B7)
 
-### 配置内容，更具自己的IP填写
+
+# 或者使用Netpaln配置网桥vmbr0
+
+## 修改配置文件
+```
+nano /etc/netplan/00-default-use-network-manager.yaml 
+```
+
+```
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    eth0:
+      dhcp4: no
+  bridges:
+    vmbr0:
+      interfaces: [eth0]
+      addresses:
+      - 192.168.1.199/24
+      routes:
+      - to: default
+        via: 192.168.1.1
+      nameservers:
+       addresses:
+         - 9.9.9.9
+         - 1.1.1.1
+
+```
+## 测试
+```
+netplan try
+```
+
+
+## 应用新的网络配置
+```
+netplan apply
+   
+```
+
+<img width="658" alt="image" src="https://github.com/user-attachments/assets/f5147d31-849c-424c-98b0-bb933066650f">
+
+
+
+
+### （2024年6月下旬以后版本不建议使用该方式）配置内容，更具自己的IP填写 
 ```shell
+
+### 2024年6月下旬以后版本不建议使用该方式
 auto lo
 iface lo inet loopback
 
