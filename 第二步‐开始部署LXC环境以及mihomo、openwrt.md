@@ -17,6 +17,27 @@ lxc-checkconfig
 <img width="511" alt="image" src="https://github.com/cooip-jm/About-openwrt/assets/78735965/060b3ddc-f70b-4721-b9c1-803052d49b14">
 
 
+# 修改lxc默认的一些配置
+
+## /etc/lxc/default.conf 
+
+```
+nano /etc/lxc/default.conf 
+```
+
+<img width="262" alt="image" src="https://github.com/user-attachments/assets/7bde2c90-3502-49e3-a412-20261f968dc5">
+
+## 可根据自己习惯，在基础配置里增加一些其他的设定
+
+## 禁用lxcbr0启动/etc/default/lxc-net
+```
+nano /etc/default/lxc-net
+```
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/6d26c13d-9be3-4916-83a8-46e6a3e32832">
+
+
+
 ## 创建第一个lxc
 
 ### 基于debian的mihomo
