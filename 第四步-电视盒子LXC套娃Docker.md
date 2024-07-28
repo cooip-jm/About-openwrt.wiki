@@ -18,7 +18,32 @@ lxc-create --name Docker --template download -- --dist ubuntu --release jammy --
 # 注意
 ## 演示里使用的是vmbr0，使用的是宿主的网桥，不是lxcbr0
 
-![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/597f333f-dc6e-42ff-9d98-c63596c9ee59)
+```
+
+# Distribution configuration
+lxc.include = /usr/share/lxc/config/common.conf
+lxc.arch = linux64
+
+# Container specific configuration 
+lxc.apparmor.profile = generated
+lxc.apparmor.allow_nesting = 1
+lxc.apparmor.raw = mount fstype=fuse,
+lxc.mount.entry = /dev/fuse dev/fuse none bind,create=file 0 0
+lxc.mount.auto = sys:mixed
+
+lxc.rootfs.path = dir:/var/lib/lxc/Docker/rootfs
+lxc.uts.name = Docker
+
+# Network configuration
+lxc.net.0.type = veth
+lxc.net.0.link = vmbr0
+lxc.net.0.flags = up
+```
+
+![telegram-cloud-photo-size-5-6133971313627349571-x](https://github.com/user-attachments/assets/1053f181-ee25-4ebd-9474-4b3b6d16ec4b)
+![telegram-cloud-photo-size-5-6133971313627349574-x](https://github.com/user-attachments/assets/3deb81d6-bd85-42aa-a8e8-ea85da62a1b1)
+
+
 
 
 ## 启动、换源、安装Docker 服务
@@ -38,12 +63,18 @@ vi /etc/apt/sources.list
 ```
 ## 安装一些基础工具
 ```s
-apt update && apt upgrade -y && apt install curl nano wget git apt-transport-https ca-certificates apt-utils software-properties-common gnupg lsb-release -y
+apt update && apt upgrade -y && apt install curl nano wget git fuse-overlayfs apt-transport-https ca-certificates apt-utils software-properties-common gnupg lsb-release -y
 ```
+
 
 ## 偷懒的一键脚本
 ```s
 curl -fsSL https://get.docker.com | bash -s docker --mirror Aliyun
+
+或者
+
+curl -fsSL https://get.docker.com | bash -s docker --mirror AzureChinaCloud
+
 ```
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/2acfe618-7c34-4ad6-a10d-a0ff500cd900)
