@@ -425,6 +425,7 @@ nano /etc/systemd/system/lxc-start.service
 Description="LXC autostart for lxc user"
 
 [Service]
+ExecStartPre=/bin/sleep 15
 ExecStart=/usr/bin/lxc-autostart --all
 
 [Install]
