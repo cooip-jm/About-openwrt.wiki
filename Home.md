@@ -17,12 +17,17 @@ arm版只能自己编译或者使用非官方包，操作简单，能快速上�
 https://t.me/openwrt_flippy
 ```
 
-# Flippy_Openwrt 频道
+# Flippy_Openwrt 频道 / armbian/openwrt arm linux内核 
 
 
 [@openwrt_flippy](https://t.me/openwrt_flippy)
 
 
+# Armbian ophub仓库地址
+
+```
+https://github.com/ophub/amlogic-s9xxx-armbian/releases
+```
 =======================================================
 ## 预计会写下面的东西
 ## 基于armbian的的电视盒子
