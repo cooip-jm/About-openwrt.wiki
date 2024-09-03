@@ -44,7 +44,35 @@ lxc.net.0.flags = up
 ![telegram-cloud-photo-size-5-6133971313627349574-x](https://github.com/user-attachments/assets/3deb81d6-bd85-42aa-a8e8-ea85da62a1b1)
 
 
+# 提示
 
+### 纯LXC 在使用docker的配置文件中添加
+###  fuse-overlayfs package installed both on host and inside container
+```
+lxc.mount.entry = /dev/fuse dev/fuse none bind,create=file 0 0
+```
+## 使用PVE的在配置文件添加
+```
+features: fuse=1,nesting=1
+```
+
+## 然后根据自己使用的rootfs，在其中安装和配置fuse-overlayfs
+### 如果不能使用包管理器安装的可以使用下面仓库中的二进制文件
+```
+https://github.com/containers/fuse-overlayfs/releases
+```
+### 存于该位置 并赋权 755
+```
+/usr/local/bin/fuse-overlayfs
+```
+
+## 配置 Docker 的存储层驱动更换为 fuse-overlayfs
+
+```
+nano /etc/docker/daemon.json​
+
+{"storage-driver": "fuse-overlayfs"}
+```
 
 ## 启动、换源、安装Docker 服务
 
