@@ -19,9 +19,9 @@ https://t.me/openwrt_flippy
 
 # Flippy_Openwrt 频道
 
-```
+
 [@openwrt_flippy](https://t.me/openwrt_flippy)
-```
+
 
 =======================================================
 ## 预计会写下面的东西
