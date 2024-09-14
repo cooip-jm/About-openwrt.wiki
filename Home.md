@@ -53,6 +53,12 @@ DDNS+V6
 
 # armtvbox All in one
 
+## 替代镜像 有时候mirrors.bfsu.edu.cn/lxc-images偶尔会不那么靠谱的时候，可以切换一下替代镜像
+
+```
+mirrors.tuna.tsinghua.edu.cn/lxc-images
+```
+
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/b0e2748f-146a-4973-adb2-16270a685ef2">
 
 [openwrt](https://github.com/cooip-jm/About-openwrt/wiki/%E7%AC%AC%E4%BA%8C%E6%AD%A5%E2%80%90%E5%BC%80%E5%A7%8B%E9%83%A8%E7%BD%B2LXC%E7%8E%AF%E5%A2%83%E4%BB%A5%E5%8F%8Amihomo%E3%80%81openwrt#%E7%AC%AC%E4%B8%89%E4%B8%AAlxc-%E8%87%AA%E5%AE%9A%E4%B9%89openwrt)
