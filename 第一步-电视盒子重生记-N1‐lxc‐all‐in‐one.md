@@ -59,7 +59,36 @@ nano /etc/network/interfaces
 ```
 nano /etc/netplan/00-default-use-network-manager.yaml 
 ```
+## 首选networkd
 
+```
+## 需要自行操作 
+##   systemctl enable systemd-networkd
+##   systemctl disable NetworkManager
+
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    eth0:
+      dhcp4: no
+  bridges:
+    vmbr0:
+      interfaces: [eth0]
+      addresses:
+      - 192.168.1.199/24
+      routes:
+      - to: default
+        via: 192.168.1.1
+      nameservers:
+       addresses:
+         - 9.9.9.9
+         - 1.1.1.1
+```
+
+
+
+## 低效率的NetworkManager
 ```
 network:
   version: 2
