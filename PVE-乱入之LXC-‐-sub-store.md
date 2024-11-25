@@ -62,6 +62,17 @@ https://xream.notion.site/Sub-Store-abe6a96944724dc6a36833d5c9ab7c87
 ```
 
 
+```
+https://github.com/sub-store-org/Sub-Store-Manager-Cli
+```
+
+## Sing-Box  Substore 模版
+
+```
+https://github.com/doyoman/doyo/tree/main/sing-box
+```
+
+
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/e5e5c3d6-5cac-4561-a436-2ce2db514ddb)
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/f73d95e6-ae66-451a-a55f-ac02d14e1304)
 
