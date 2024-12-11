@@ -28,6 +28,7 @@ lxc.arch = linux64
 lxc.apparmor.profile = generated
 lxc.apparmor.allow_nesting = 1
 lxc.apparmor.raw = mount fstype=fuse,
+# fuse-overlayfs package installed both on host and inside container
 lxc.mount.entry = /dev/fuse dev/fuse none bind,create=file 0 0
 lxc.mount.auto = sys:mixed
 
