@@ -70,7 +70,7 @@ https://github.com/containers/fuse-overlayfs/releases
 ## 配置 Docker 的存储层驱动更换为 fuse-overlayfs
 
 ```
-nano /etc/docker/daemon.json​
+nano /etc/docker/daemon.json
 
 {"storage-driver": "fuse-overlayfs"}
 ```
