@@ -96,3 +96,7 @@ armbian-update
 
 ![image](https://github.com/cooip-jm/About-openwrt/assets/78735965/933d9352-126c-43e4-ae9c-7ffe259865de)
 
+# ARM PVE群
+‘’’
+https://t.me/hk1boxpve
+‘’’
