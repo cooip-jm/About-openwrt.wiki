@@ -124,3 +124,41 @@ services:
     stdin_open: true
     tty: true
 ```
+
+
+### 又或者
+Sub-Sore
+compose.yaml 前端80，后端3000
+```
+services:
+    sub-store:
+        stdin_open: true
+        tty: true
+        restart: always
+        environment:
+            - HOST=0.0.0.0
+            - PORT=9876
+            - SUB_STORE_BACKEND_API_PORT=3000
+            - SUB_STORE_FRONTEND_PORT=80
+            - SUB_STORE_BACKEND_API_HOST=0.0.0.0
+            - SUB_STORE_FRONTEND_HOST=0.0.0.0
+        volumes:
+            - /root/sub-store-data:/opt/app/data
+        container_name: sub-store
+        image: xream/sub-store
+        network_mode: host
+```
+
+
+### 与之配合的watchtower compose.yaml
+
+```
+services:
+    watchtower:
+        container_name: watchtower
+        restart: always
+        volumes:
+            - /var/run/docker.sock:/var/run/docker.sock
+        image: containrrr/watchtower
+        command: --cleanup -i 7800 --warn-on-head-failure never -c sub-store
+```
