@@ -55,6 +55,12 @@ nano /etc/network/interfaces
 
 # 或者使用Netpaln配置网桥vmbr0
 
+## 安装网桥
+```
+apt update && apt install bridge-utils -y
+```
+
+
 ## 修改配置文件
 ```
 nano /etc/netplan/00-default-use-network-manager.yaml 
