@@ -159,6 +159,6 @@ services:
         restart: always
         volumes:
             - /var/run/docker.sock:/var/run/docker.sock
-        image: containrrr/watchtower
+        image: ghcr.io/nicholas-fedor/watchtower:latest
         command: --cleanup -i 7800 --warn-on-head-failure never -c sub-store
 ```
