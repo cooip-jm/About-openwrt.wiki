@@ -142,6 +142,9 @@ services:
             - SUB_STORE_FRONTEND_PORT=80
             - SUB_STORE_BACKEND_API_HOST=0.0.0.0
             - SUB_STORE_FRONTEND_HOST=0.0.0.0
+            - SUB_STORE_FRONTEND_BACKEND_PATH=/
+            - SUB_STORE_CORS_ALLOWED_ORIGINS=*
+
         volumes:
             - /root/sub-store-data:/opt/app/data
         container_name: sub-store
